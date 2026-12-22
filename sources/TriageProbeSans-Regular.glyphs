@@ -1,0 +1,38 @@
+{
+.appVersion = "3.2";
+familyName = TriageProbeSans;
+fontMaster = (
+{
+ascender = 800;
+capHeight = 700;
+descender = -200;
+id = "MASTER-1";
+xHeight = 500;
+}
+);
+glyphs = (
+{
+glyphname = .notdef;
+layers = (
+{
+layerId = "MASTER-1";
+width = 500;
+}
+);
+unicode = 0;
+},
+{
+glyphname = A;
+layers = (
+{
+layerId = "MASTER-1";
+width = 600;
+}
+);
+unicode = 65;
+}
+);
+unitsPerEm = 1000;
+versionMajor = 1;
+versionMinor = 0;
+}
